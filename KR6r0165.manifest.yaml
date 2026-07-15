@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6r0165/v1
 canonical_location: https://kanripo.org/bkk/KR6r0165/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 兜率龜鏡集
   identifiers:
@@ -21,15 +21,15 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0165_000.yaml, hash: 'sha256:a784c4c31db25a0520fc743b9b439a54cee9dabee84aec91e956d6988a7df3f4'}
-  - {seq: 1, filename: KR6r0165_001.yaml, hash: 'sha256:bb4b3ef62f9b1e09c2510e8d0fa49a2ce9eb5b81fbc247a1a549da20ea8e8159'}
-  - {seq: 2, filename: KR6r0165_002.yaml, hash: 'sha256:461458b383c603c723f17e63d8dc61b70d258fae7ec5b474092141404c08add5'}
-  - {seq: 3, filename: KR6r0165_003.yaml, hash: 'sha256:08736225480e09610fe161f9f7aa2f468e9da0846863bae3887706cd22a1c1e2'}
+  - {seq: 0, filename: KR6r0165_000.yaml, hash: 'sha256:61cc39813db9426cc13674e6e1ed6c06f0134e30994cd57014d0cd26082e3c64'}
+  - {seq: 1, filename: KR6r0165_001.yaml, hash: 'sha256:b0f04c230aa31d592d92c9d6809d836c4c1aa946588b1be6e1f83d1420ed7629'}
+  - {seq: 2, filename: KR6r0165_002.yaml, hash: 'sha256:828f9b71befae2724b6afcefb8c138a161812e0ba16d2bc176025f314d441a5f'}
+  - {seq: 3, filename: KR6r0165_003.yaml, hash: 'sha256:937bedb163bf7f3e5dddd01c5680e706eed78646ec8b6c0b13d29d8733fb58ed'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0165_000.markers.yaml, hash: 'sha256:698b45cb57136785dfd2f02b9762e9b75df16acb3cdc6ef2c7e12c36f005787d'}
-  - {seq: 1, role: markers, filename: assets/KR6r0165_001.markers.yaml, hash: 'sha256:b5e08e536ddd52923d38ed5e64a82f3ef4aadedef99d0d77f1503c87585991a8'}
-  - {seq: 2, role: markers, filename: assets/KR6r0165_002.markers.yaml, hash: 'sha256:f3d124d72412276e0311e3a0b3283ed2f7b4f78a0879a630b12d1556e2daecac'}
-  - {seq: 3, role: markers, filename: assets/KR6r0165_003.markers.yaml, hash: 'sha256:a46677a04219eb765065d8d7df3fcb938cb574b7b9ba8c52cd7d74194a7cab4f'}
+  - {seq: 0, role: markers, filename: assets/KR6r0165_000.markers.yaml, hash: 'sha256:40eda3acb31ac04b61fd75bf3362dbf9929ca701443324f9ad7221ea9c1fd257'}
+  - {seq: 1, role: markers, filename: assets/KR6r0165_001.markers.yaml, hash: 'sha256:38bda36b0d25c9d87d0d5a6be311c2019271a8f6699169df60a9a6b7b79d5c69'}
+  - {seq: 2, role: markers, filename: assets/KR6r0165_002.markers.yaml, hash: 'sha256:09107e6180bf2dcc73da1b1d5746f55cc3765d4daf34a7d78a7776ab282242ed'}
+  - {seq: 3, role: markers, filename: assets/KR6r0165_003.markers.yaml, hash: 'sha256:9ad8fef798df4f64d629215131e060fea130349b5179b2bc006dbf7d5fbeaab6'}
 table_of_contents:
 - ref:
     seq: 0
@@ -941,4 +941,7 @@ table_of_contents:
   label: 讚彌勒佛四禮願文(玄奘法師依經翻出)
   type: mulu
   level: 1
-hash: sha256:b733cbe227f150d6f6b6b69b37fcf1b92a4e6d6dec441114503ad2ebb1992864
+hash: sha256:015c7cadfaa8ed43f9b22c23dd87dc96d012597805dcb6b25b378c5ab91f9136
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
