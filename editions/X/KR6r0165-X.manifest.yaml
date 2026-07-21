@@ -19,12 +19,12 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0165_000-X.yaml, hash: 'sha256:a784c4c31db25a0520fc743b9b439a54cee9dabee84aec91e956d6988a7df3f4'}
+  - {seq: 0, filename: KR6r0165_000-X.yaml, hash: 'sha256:095cd6ee8aa20265aaf7c92907df32390998c8159065538cfa620d2cee7d12eb'}
   - {seq: 1, filename: KR6r0165_001-X.yaml, hash: 'sha256:bb4b3ef62f9b1e09c2510e8d0fa49a2ce9eb5b81fbc247a1a549da20ea8e8159'}
   - {seq: 2, filename: KR6r0165_002-X.yaml, hash: 'sha256:461458b383c603c723f17e63d8dc61b70d258fae7ec5b474092141404c08add5'}
   - {seq: 3, filename: KR6r0165_003-X.yaml, hash: 'sha256:08736225480e09610fe161f9f7aa2f468e9da0846863bae3887706cd22a1c1e2'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0165_000-X.markers.yaml, hash: 'sha256:9c1ecd2c3c6b6a60f9e7825655b361dcbe93eedf6bff92578fe75a5479ad4334'}
+  - {seq: 0, role: markers, filename: assets/KR6r0165_000-X.markers.yaml, hash: 'sha256:c60659a31c63c731d21b2013a56479e379d3ce1e5190cfb4f1d6a0df7247df7f'}
   - {seq: 1, role: markers, filename: assets/KR6r0165_001-X.markers.yaml, hash: 'sha256:8f26757cc6ab00bf282c4e8b7a946f91625460198d3cb0c1c0db04ff49f25446'}
   - {seq: 2, role: markers, filename: assets/KR6r0165_002-X.markers.yaml, hash: 'sha256:8238def8dc5334c9210484719984bf83dec587aa9e562765b96f529cee47e79b'}
   - {seq: 3, role: markers, filename: assets/KR6r0165_003-X.markers.yaml, hash: 'sha256:518c73cf3ebd29f16ef6a62ea48eb8e35cb6c792c60784c4286204a04e30657f'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0165_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1643-A 兜率龜鏡集緣起
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0165_X_000-mulu-2
     span:
-    - front
+    - body
     - 542
     - 542
   label: 兜率龜鏡集目錄
@@ -939,4 +939,4 @@ table_of_contents:
   label: 讚彌勒佛四禮願文(玄奘法師依經翻出)
   type: mulu
   level: 1
-hash: sha256:4923156fadebcd68334786b0875c951f3f9639474e26817043a44d55cf84688b
+hash: sha256:b226ef0cb99213cbb48b4243fd81dae3b2eb029b87cb8798e7886d6f69e22336

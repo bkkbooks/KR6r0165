@@ -21,12 +21,12 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0165_000.yaml, hash: 'sha256:61cc39813db9426cc13674e6e1ed6c06f0134e30994cd57014d0cd26082e3c64'}
+  - {seq: 0, filename: KR6r0165_000.yaml, hash: 'sha256:f821cd11feba18cd331f3742125b0ac2a340e9ad39b1cc41855c23954a21ccd7'}
   - {seq: 1, filename: KR6r0165_001.yaml, hash: 'sha256:b0f04c230aa31d592d92c9d6809d836c4c1aa946588b1be6e1f83d1420ed7629'}
   - {seq: 2, filename: KR6r0165_002.yaml, hash: 'sha256:828f9b71befae2724b6afcefb8c138a161812e0ba16d2bc176025f314d441a5f'}
   - {seq: 3, filename: KR6r0165_003.yaml, hash: 'sha256:937bedb163bf7f3e5dddd01c5680e706eed78646ec8b6c0b13d29d8733fb58ed'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0165_000.markers.yaml, hash: 'sha256:40eda3acb31ac04b61fd75bf3362dbf9929ca701443324f9ad7221ea9c1fd257'}
+  - {seq: 0, role: markers, filename: assets/KR6r0165_000.markers.yaml, hash: 'sha256:ca5fa06acd82f43601c82bc2d75de01020fff20c9b960fe5883c11c53269b659'}
   - {seq: 1, role: markers, filename: assets/KR6r0165_001.markers.yaml, hash: 'sha256:38bda36b0d25c9d87d0d5a6be311c2019271a8f6699169df60a9a6b7b79d5c69'}
   - {seq: 2, role: markers, filename: assets/KR6r0165_002.markers.yaml, hash: 'sha256:09107e6180bf2dcc73da1b1d5746f55cc3765d4daf34a7d78a7776ab282242ed'}
   - {seq: 3, role: markers, filename: assets/KR6r0165_003.markers.yaml, hash: 'sha256:9ad8fef798df4f64d629215131e060fea130349b5179b2bc006dbf7d5fbeaab6'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0165_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1643-A 兜率龜鏡集緣起
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0165_X_000-mulu-2
     span:
-    - front
+    - body
     - 542
     - 542
   label: 兜率龜鏡集目錄
@@ -941,7 +941,7 @@ table_of_contents:
   label: 讚彌勒佛四禮願文(玄奘法師依經翻出)
   type: mulu
   level: 1
-hash: sha256:015c7cadfaa8ed43f9b22c23dd87dc96d012597805dcb6b25b378c5ab91f9136
+hash: sha256:f242339d2b5ba78b14492811bb4ccb9fa545878f5fcc6aa84b443aca4844e16a
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
